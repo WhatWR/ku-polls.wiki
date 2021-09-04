@@ -1,9 +1,5 @@
 # Requirements
 
-1
+1. Colleting data from the polls 
 
-2
-
-3
-
-4
+2. User can see the result
